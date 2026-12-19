@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+datasets
+openpyxl
+spacy
+torch
+transformers
+scikit-learn
+matplotlib

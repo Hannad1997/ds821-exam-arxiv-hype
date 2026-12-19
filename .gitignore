@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+Data/embeddings.npy
+Data/arxiv_sample.csv
+Data/arxiv_sample_with_fields.csv
+Data/~$*

@@ -1,0 +1,201 @@
+id,year,field,category
+0809.0298,2008,Mathematics,math.AG
+1405.2514,2014,Physics,hep-ph
+1706.02303,2017,Physics,astro-ph.GA
+2101.01263,2021,Mathematics,math.OC
+2309.16889,2023,Computer science,cs.CV
+0708.4053,2007,Physics,cond-mat.str-el
+0908.2789,2009,Physics,quant-ph
+1509.07641,2015,Mathematics,math.CO
+1402.2444,2014,Physics,hep-th
+1702.05211,2017,Physics,physics.hist-ph
+1003.3578,2010,Mathematics,math.AP
+1810.04331,2018,Computer science,cs.DS
+1403.2827,2014,Physics,quant-ph
+1606.09558,2016,Physics,astro-ph.GA
+2111.07668,2021,Computer science,cs.LG
+2312.08073,2023,Physics,cond-mat.mtrl-sci
+0802.0724,2008,Physics,hep-ph
+1901.01988,2019,Mathematics,math.NT
+0902.2377,2009,Physics,nucl-th
+1705.04954,2017,Mathematics,math.CO
+1202.3712,2012,Computer science,cs.LG
+2005.09999,2020,Computer science,cs.RO
+2307.05621,2023,Physics,nucl-th
+2211.01308,2022,Physics,nucl-th
+2401.15323,2024,Computer science,cs.SD
+2406.18464,2024,Physics,physics.flu-dyn
+1803.10561,2018,Computer science,cs.DM
+2003.11617,2020,Electrical engineering,eess.IV
+1106.5728,2011,Physics,math-ph
+1106.5374,2011,Physics,hep-ph
+1608.05783,2016,Computer science,cs.NI
+2009.14107,2020,Physics,cond-mat.mtrl-sci
+1708.08278,2017,Statistics,stat.ME
+1906.05861,2019,Physics,gr-qc
+0803.2152,2008,Physics,cond-mat.mes-hall
+2305.18172,2023,Physics,nlin.CD
+2207.00524,2022,Finance,q-fin.CP
+1304.3636,2013,Physics,nucl-th
+1003.0113,2010,Physics,physics.ins-det
+2008.13485,2020,Computer science,cs.LG
+1503.07611,2015,Physics,hep-ph
+1604.06158,2016,Computer science,cs.HC
+1307.0853,2013,Physics,cond-mat.mtrl-sci
+2105.02169,2021,Electrical engineering,eess.SY
+2405.09644,2024,Physics,quant-ph
+1412.1144,2014,Physics,physics.ins-det
+1011.2464,2010,Physics,quant-ph
+1904.06319,2019,Computer science,cs.LO
+1506.07431,2015,Mathematics,math.AP
+1808.05572,2018,Economics,econ.EM
+0705.4374,2007,Mathematics,math.NA
+1206.4824,2012,Physics,hep-th
+2305.10420,2023,Computer science,cs.CV
+2107.02555,2021,Electrical engineering,eess.IV
+2103.04412,2021,Computer science,cs.RO
+0903.1017,2009,Computer science,cs.DM
+1810.05973,2018,Statistics,stat.ME
+0910.1865,2009,Computer science,cs.MA
+1002.0614,2010,Mathematics,math.PR
+1505.03105,2015,Computer science,cs.CL
+1908.07348,2019,Physics,quant-ph
+2108.10915,2021,Physics,astro-ph.SR
+1701.08869,2017,Computer science,cs.CV
+2405.13006,2024,Computer science,cs.CL
+0711.3327,2007,Computer science,cs.OH
+1609.09333,2016,Computer science,cs.DC
+1301.4639,2013,Mathematics,math.CO
+2403.17290,2024,Mathematics,math.CO
+1105.4220,2011,Physics,math-ph
+2302.10812,2023,Computer science,cs.PL
+1107.5964,2011,Physics,quant-ph
+1706.00452,2017,Physics,quant-ph
+1905.07781,2019,Physics,astro-ph.EP
+1512.08827,2015,Physics,astro-ph.EP
+1009.3106,2010,Mathematics,math.AP
+1012.3670,2010,Physics,physics.optics
+0807.0670,2008,Physics,cond-mat.mes-hall
+2207.10714,2022,Physics,hep-ph
+1709.09752,2017,Mathematics,math.AG
+1405.1774,2014,Physics,cond-mat.str-el
+2205.02143,2022,Statistics,stat.ME
+1604.05950,2016,Mathematics,math.GR
+1711.04845,2017,Statistics,stat.ML
+1501.06244,2015,Physics,cond-mat.supr-con
+1105.3083,2011,Physics,astro-ph.SR
+1810.06291,2018,Statistics,stat.ML
+1009.2635,2010,Physics,hep-ph
+1112.4069,2011,Mathematics,math.PR
+2305.10887,2023,Computer science,cs.IT
+1704.00153,2017,Mathematics,math.CO
+2208.06750,2022,Physics,hep-ph
+1601.03153,2016,Physics,hep-ph
+1404.5727,2014,Physics,physics.optics
+0706.1304,2007,Mathematics,math.AG
+1311.5274,2013,Statistics,stat.ME
+1405.1277,2014,Physics,astro-ph.CO
+1903.01669,2019,Computer science,cs.RO
+1203.0806,2012,Physics,hep-ph
+2205.12321,2022,Physics,hep-th
+2208.12617,2022,Computer science,cs.CY
+2309.06297,2023,Biology,q-bio.QM
+2108.10083,2021,Physics,physics.soc-ph
+1705.10267,2017,Physics,cond-mat.mes-hall
+1304.3677,2013,Mathematics,math.OC
+cond-mat/0701281,2007,Physics,cond-mat.supr-con
+1201.0814,2012,Mathematics,math.DG
+2201.11019,2022,Mathematics,math.OC
+1708.04300,2017,Physics,astro-ph.HE
+2311.05635,2023,Physics,cond-mat.soft
+1904.07333,2019,Computer science,cs.SI
+1502.04602,2014,Mathematics,math.AP
+2104.07832,2021,Physics,physics.comp-ph
+0811.3262,2008,Physics,cond-mat.supr-con
+1311.3002,2013,Mathematics,math.AP
+2402.16459,2024,Computer science,cs.CL
+1902.03684,2019,Physics,astro-ph.EP
+1109.5046,2011,Physics,cond-mat.soft
+0705.3899,2007,Physics,hep-ph
+1511.05370,2015,Mathematics,math.PR
+2009.09502,2020,Electrical engineering,eess.SP
+1401.7053,2014,Mathematics,math.FA
+2002.06883,2020,Electrical engineering,eess.SY
+0705.3598,2007,Mathematics,math.PR
+2211.11339,2022,Physics,hep-ex
+1806.04206,2018,Economics,econ.EM
+1511.09264,2015,Physics,hep-th
+2102.01141,2021,Statistics,stat.AP
+0710.1810,2007,Physics,quant-ph
+1308.6410,2013,Mathematics,math.RA
+1406.3089,2014,Biology,q-bio.SC
+1608.00302,2016,Computer science,cs.AI
+0806.1492,2008,Mathematics,math.HO
+0910.0348,2009,Physics,cond-mat.soft
+0812.4106,2008,Physics,quant-ph
+1604.07113,2016,Mathematics,math.DS
+1502.03411,2015,Statistics,stat.AP
+2402.17386,2024,Physics,hep-ph
+2105.04089,2021,Mathematics,math.NA
+1207.5683,2012,Physics,hep-th
+1402.1411,2014,Physics,cond-mat.supr-con
+0710.4215,2007,Physics,hep-lat
+0802.3602,2008,Physics,physics.atom-ph
+1203.0048,2012,Physics,physics.ins-det
+2207.00679,2022,Electrical engineering,eess.SY
+1112.1670,2011,Computer science,cs.AI
+1301.7465,2013,Mathematics,math.LO
+1010.0734,2010,Physics,physics.atom-ph
+1802.08586,2018,Computer science,cs.DB
+1203.6272,2012,Physics,nucl-th
+1209.5508,2012,Physics,cond-mat.mtrl-sci
+1912.07797,2019,Physics,nucl-th
+1211.5520,2012,Computer science,cs.CE
+0809.2042,2008,Physics,astro-ph
+1905.05143,2019,Computer science,cs.CV
+2002.04672,2020,Computer science,cs.CV
+2407.02563,2024,Physics,gr-qc
+0812.4851,2008,Physics,astro-ph
+1807.04995,2018,Physics,nucl-th
+2403.19071,2024,Physics,astro-ph.SR
+1810.02007,2018,Physics,astro-ph.EP
+1306.1116,2013,Mathematics,math.AP
+1304.2127,2013,Physics,hep-ph
+0812.3879,2008,Mathematics,math.CA
+1201.0100,2011,Physics,physics.flu-dyn
+1508.04758,2015,Mathematics,math.NA
+1610.03721,2016,Computer science,cs.DS
+0903.0177,2009,Physics,nlin.CD
+2304.02619,2023,Physics,cond-mat.mes-hall
+1307.5658,2013,Mathematics,math.AC
+2103.09804,2021,Computer science,cs.IT
+1102.0197,2011,Physics,quant-ph
+2002.11057,2020,Physics,hep-ph
+0911.3973,2009,Mathematics,math.FA
+1112.2771,2011,Biology,q-bio.GN
+1905.06545,2019,Computer science,cs.PL
+1809.00890,2018,Computer science,cs.IT
+2012.03228,2020,Computer science,cs.RO
+1010.5006,2010,Physics,hep-th
+gr-qc/0701088,2007,Physics,gr-qc
+1003.4590,2010,Physics,quant-ph
+1202.6130,2012,Physics,physics.comp-ph
+1401.3073,2014,Mathematics,math.AG
+1509.07978,2015,Physics,physics.class-ph
+2308.01162,2023,Physics,nlin.CD
+2006.04162,2020,Mathematics,math.PR
+1009.4540,2010,Physics,gr-qc
+2403.10925,2024,Computer science,cs.CV
+0807.0915,2008,Physics,hep-ph
+1202.4338,2012,Mathematics,math.DS
+1602.08546,2016,Physics,cond-mat.mtrl-sci
+1204.3547,2012,Statistics,stat.ME
+0903.5324,2009,Physics,cond-mat.quant-gas
+1009.0392,2010,Mathematics,math.MG
+1110.4820,2011,Computer science,cs.CR
+2010.01554,2020,Computer science,cs.CL
+1904.07551,2019,Physics,quant-ph
+1603.04613,2016,Statistics,stat.CO
+1810.10283,2018,Physics,astro-ph.GA
+1505.05273,2015,Physics,astro-ph.GA
+0708.4274,2007,Physics,astro-ph
